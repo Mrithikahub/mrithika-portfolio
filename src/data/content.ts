@@ -465,6 +465,15 @@ export const certifications = {
     { name: "NPTEL Elite: Java", issuer: "IIT Kharagpur", date: "Jul–Oct 2025", mark: "NPTEL", logo: "nptel", status: "verified", file: "nptel-java.pdf" },
     { name: "NPTEL Elite: DBMS", issuer: "IIT Kharagpur", date: "Jan–Mar 2026", mark: "NPTEL", logo: "nptel", status: "verified", file: "nptel-dbms.pdf" },
     {
+      name: "NPTEL: Introduction to Machine Learning",
+      issuer: "IIT Madras (NPTEL)",
+      date: "Jul–Oct 2026, 12-week course",
+      mark: "NPTEL",
+      logo: "nptel",
+      status: "verified",
+      file: "nptel-intro-ml.pdf",
+    },
+    {
       name: "PHIL102: Introduction to Critical Thinking and Logic",
       issuer: "Saylor University",
       date: "Apr 2026",
@@ -492,8 +501,8 @@ export const certifications = {
       status: "verified",
       file: "Networking_Devices_and_Initial_Configuration_cisco.pdf",
     },
-    { name: "AI/ML Program", issuer: "CDAC, MEPZ", date: "Expected Nov 2026", mark: "CDAC", logo: "cdac", status: "progress" },
-    { name: "AWS Cloud Practitioner", issuer: "Amazon Web Services", date: "Expected Nov 2026", mark: "AWS", logo: "awsprogress", status: "progress" },
+    { name: "AI/ML Program", issuer: "CDAC, MEPZ", date: "Expected Jan 2027", mark: "CDAC", logo: "cdac", status: "progress" },
+    { name: "AWS Cloud Practitioner", issuer: "Amazon Web Services", date: "Expected Jan 2027", mark: "AWS", logo: "awsprogress", status: "progress" },
   ] satisfies Cert[] as Cert[],
 };
 
